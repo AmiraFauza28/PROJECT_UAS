@@ -1,0 +1,357 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Times New Roman', Times, serif;
+    background:white;
+}
+
+/* ================= NAVBAR ================= */
+
+.navigasi{
+    width:calc(100% - 80px);
+    height:65px;
+
+    position:absolute;
+    top:20px;
+    left:40px;
+
+    background:#133f92;
+
+    border-radius:35px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 35px;
+
+    z-index:1000;
+}
+
+.logo h2{
+    color:white;
+    font-size:30px;
+}
+
+.menu ul{
+    display:flex;
+    align-items:center;
+    list-style:none;
+    gap:30px;
+}
+
+.menu ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.menu ul li a:hover{
+    color:yellow;
+}
+
+/* Tombol Selengkapnya */
+
+.btn-nav{
+
+    width:130px;
+    height:40px;
+
+    background:#fff7a8;
+
+    color:#133f92;
+
+    border-radius:25px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-decoration:none;
+
+    font-weight:bold;
+}
+
+.btn-nav:hover{
+    background:white;
+}
+
+/* ================= BANNER ================= */
+
+.banner{
+
+    width:100%;
+    min-height:85vh;
+
+    background:#082b6d;
+
+    border-radius:0 0 80px 80px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.banner img{
+
+    width:150px;
+    height:150px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:5px solid white;
+}
+
+.banner h1{
+
+    color:white;
+
+    font-size:35px;
+
+    margin-top:20px;
+}
+
+.banner p{
+
+    color:white;
+
+    margin:20px 0;
+
+    font-size:18px;
+}
+
+.banner button{
+
+    width:220px;
+    height:50px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:yellow;
+
+    color:#133f92;
+
+    font-size:20px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+}
+
+.banner button:hover{
+
+    background:white;
+}
+
+/* ================= ANIMASI ================= */
+
+h1 span::before{
+
+    content:"";
+
+    animation:gerak 2s infinite;
+
+    color:white;
+}
+
+@keyframes gerak{
+
+    0%{
+        content:" Selamat Datang!";
+    }
+
+    50%{
+        content:" Saya Amira Fauza Simangunsong";
+    }
+
+    100%{
+        content:" Terima Kasih Sudah Mampir";
+    }
+
+}
+
+/* ================= TENTANG ================= */
+
+.tentang-diri-saya{
+
+    width:90%;
+
+    margin:80px auto;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:60px;
+}
+
+.tentang-diri-saya img{
+
+    width:200px;
+
+    height:200px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+}
+
+.isi-tentang{
+
+    width:700px;
+}
+
+.isi-tentang h2{
+
+    margin-bottom:20px;
+
+    font-size:28px;
+}
+
+.isi-tentang p{
+
+    text-align:justify;
+
+    line-height:1.8;
+
+    color:grey;
+}
+
+/* ================= PENDIDIKAN & SOFTSKILL ================= */
+
+.judul-label {
+    text-align: center;
+    margin: 50px 0 20px;
+}
+
+.box-pendidikan,
+.box-softskill {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.box-anak {
+    width: 300px;
+    min-height: 320px;
+
+    background-color: rgb(180,175,175);
+
+    border-radius: 10px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 20px;
+}
+
+.box-anak img {
+    width: 80px;
+    margin-bottom: 15px;
+}
+
+.box-anak h3 {
+    margin-bottom: 15px;
+}
+
+.box-anak p {
+    line-height: 1.6;
+}
+.box-anak:hover{
+    color: black;
+    background-color: #ffa8a8;
+    transform: translateY(-8px);
+    transition: 0,3s ease;
+    cursor: pointer;
+}
+/* ================= KONTAK ================= */
+
+.box-kontak {
+    width: 80%;
+    margin: 60px auto;
+
+    background: rgb(12,67,116);
+
+    color: white;
+
+    border-radius: 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 30px 40px;
+}
+
+.box-kontak img {
+    width: 100px;
+}
+
+.info-kontak {
+    flex: 1;
+    margin-left: 20px;
+}
+
+.info-kontak h2 {
+    font-size: 35px;
+}
+
+.info-kontak p {
+    margin-top: 5px;
+    font-size: 24px;
+}
+
+.box-kontak button {
+    padding: 12px 30px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: rgb(94,185,227);
+
+    cursor: pointer;
+
+    font-weight: bold;
+}
+
+.box-kontak button:hover {
+    background: white;
+}
+
+/* ================= FOOTER ================= */
+
+.footer {
+    background: rgb(12,67,116);
+    color: white;
+
+    text-align: center;
+
+    padding: 15px;
+    margin-top: 30px;
+}
+
+.footer:hover {
+    color: red;
+}
